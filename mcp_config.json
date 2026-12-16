@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "ironclad": {
+      "url": "https://mcp.${IRONCLAD_REGION}.ironcladapp.com/mcp",
+      "variables": [
+        {
+          "name": "IRONCLAD_REGION",
+          "title": "Ironclad region",
+          "description": "The Ironclad environment your account lives in. Enter it in lowercase: na1 (North America), eu1 (Europe), or demo (sandbox). It is the part before .ironcladapp.com in the address you sign in at, for example na1 for na1.ironcladapp.com.",
+          "link": "https://support.ironcladapp.com/hc/en-us/articles/39887632957463-Connect-an-MCP-Client-to-Ironclad-MCP-Server"
+        }
+      ]
+    }
+  }
+}

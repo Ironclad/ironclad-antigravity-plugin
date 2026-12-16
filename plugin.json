@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "ironclad",
+  "displayName": "Ironclad",
+  "version": "0.1.0",
+  "description": "Search your Ironclad contracts in plain language and manage obligations. Results only include records your Ironclad account can access.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Find all active NDAs expiring in the next 90 days",
+    "Do we have an active agreement with Acme, and what kind is it?",
+    "List all contracts with a total contract value greater than $1,000,000"
+  ],
+  "author": {
+    "name": "Ironclad",
+    "url": "https://ironclad.ai"
+  },
+  "homepage": "https://support.ironcladapp.com/hc/en-us/articles/39887091143319-Ironclad-MCP-Server",
+  "repository": "https://github.com/ironclad/ironclad-antigravity-plugin",
+  "license": "MIT",
+  "keywords": [
+    "ironclad",
+    "legal",
+    "contracts",
+    "clm",
+    "obligations",
+    "contract-search"
+  ]
+}
